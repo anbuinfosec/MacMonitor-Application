@@ -2,7 +2,7 @@ PYTHON      ?= $(shell command -v python3.14 || command -v python3)
 BUILD_PY    ?= /usr/bin/python3
 SWIFTC      ?= swiftc
 
-.PHONY: all build pypi test install autostart uninstall clean
+.PHONY: all build pypi upload testpypi test install autostart uninstall clean
 
 all: build test
 
@@ -14,6 +14,12 @@ build:
 pypi:
 	rm -rf dist build *.egg-info
 	$(BUILD_PY) setup.py sdist bdist_wheel
+
+upload:
+	twine upload dist/*
+
+testpypi:
+	twine upload --repository testpypi dist/*
 
 test:
 	PYTHONPATH=. $(PYTHON) -m unittest discover -s tests -v

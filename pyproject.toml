@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "MacMonitor — macOS hardware telemetry agent, Menu Bar controller, and BLE GATT peripheral for ESP32 OLED"
 readme = "README.md"
 license = { text = "MIT" }
-authors = [{ name = "Mohammad Alamin", email = "contact@anbuinfosec.dev" }]
+authors = [{ name = "Mohammad Alamin", email = "anbuinfosec@gmail.com" }]
 keywords = ["macos", "telemetry", "ble", "bluetooth", "esp32", "oled", "menubar", "apple-silicon"]
 classifiers = [
   "Development Status :: 5 - Production/Stable",
@@ -37,8 +37,8 @@ full = [
 
 [project.urls]
 Homepage = "https://anbuinfosec.dev"
-Repository = "https://github.com/anbuinfosec/MacMonitor"
-Issues = "https://github.com/anbuinfosec/MacMonitor/issues"
+Repository = "https://github.com/anbuinfosec/MacMonitor-Application"
+Issues = "https://github.com/anbuinfosec/MacMonitor-Application/issues"
 
 [project.scripts]
 macmonitor = "macmonitor.main:main"
