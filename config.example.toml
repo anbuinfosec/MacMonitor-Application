@@ -1,0 +1,35 @@
+# MacMonitor v2 Example Configuration
+# Copy to ~/.config/macmonitor/config.toml
+
+[telemetry]
+interval_sec = 1.0
+process_interval_sec = 2.0
+top_processes_count = 5
+# Privileged powermetrics is optional and disabled by default (never prompt for password).
+enable_privileged_powermetrics = false
+enable_hid_temperature = true
+enable_gpu_ioreg = true
+disk_path = "/"
+
+[ble]
+device_name = "MacMonitor-Host"
+service_uuid = "8f6a0001-9c4d-4a2e-8b3f-0d6a5c7e1000"
+default_mtu = 185
+heartbeat_interval_sec = 5.0
+connection_timeout_sec = 15.0
+backend = "auto"
+swift_helper_path = ""
+
+[security]
+require_auth = true
+keychain_service = "dev.anbuinfosec.macmonitor"
+keychain_account = "pairing_key"
+max_commands_per_window = 12
+command_window_sec = 5.0
+max_auth_failures = 5
+auth_lockout_sec = 60.0
+
+[logging]
+level = "INFO"
+max_bytes = 5242880
+backup_count = 5

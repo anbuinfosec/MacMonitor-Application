@@ -1,0 +1,4 @@
+[console_scripts]
+macmon = macmonitor.main:main
+macmonitor = macmonitor.main:main
+

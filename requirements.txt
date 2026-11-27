@@ -1,0 +1,7 @@
+# Core macOS agent works offline with Python 3.11+ stdlib + native CoreBluetooth Swift helper.
+# Optional Python packages for cross-platform/enhanced collectors:
+psutil>=5.9.0
+bleak>=0.22.0
+bless>=0.2.6
+pyobjc-framework-CoreBluetooth>=10.0; sys_platform == "darwin"
+pytest>=8.0.0

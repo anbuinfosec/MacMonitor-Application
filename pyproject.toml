@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=58.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "macmonitor"
+version = "1.0.0"
+description = "MacMonitor — macOS hardware telemetry agent, Menu Bar controller, and BLE GATT peripheral for ESP32 OLED"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Mohammad Alamin", email = "contact@anbuinfosec.dev" }]
+keywords = ["macos", "telemetry", "ble", "bluetooth", "esp32", "oled", "menubar", "apple-silicon"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: MacOS X",
+  "Environment :: No Input/Output (Daemon)",
+  "Intended Audience :: Developers",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: MacOS :: MacOS X",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: System :: Hardware",
+  "Topic :: System :: Monitoring",
+]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+full = [
+  "psutil>=5.9.0",
+  "bleak>=0.22.0",
+]
+
+[project.urls]
+Homepage = "https://anbuinfosec.dev"
+Repository = "https://github.com/anbuinfosec/MacMonitor"
+Issues = "https://github.com/anbuinfosec/MacMonitor/issues"
+
+[project.scripts]
+macmonitor = "macmonitor.main:main"
+macmon = "macmonitor.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["macmonitor*"]
+
+[tool.setuptools.package-data]
+macmonitor = ["native/*.swift"]
